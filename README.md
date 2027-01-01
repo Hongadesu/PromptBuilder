@@ -1,6 +1,6 @@
 <div align="center">
 <p align="center">
-<img src="assets/logo.svg" height="150" alt="banner">
+<img src="assets/logo.png" height="150" alt="banner">
 </p>
 <h1>Prompt Builder</h1>
 <br>
